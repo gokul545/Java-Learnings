@@ -6,6 +6,8 @@ public class MapDemo {
 	public static void main(String[] args) {
 		HashMap<String, Integer> map = new HashMap<String, Integer>();
 		
+		System.out.println("Hello for git");
+		
 		map.put("English", 95);
 		map.put("Tamil", 100);
 		map.put("Maths", 87);
