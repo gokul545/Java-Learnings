@@ -1,0 +1,17 @@
+package nestedLooping;
+
+import java.util.Scanner;
+
+public class MultiplicationTable {
+	public static void main(String[] args) {
+		Scanner scan = new Scanner(System.in);	
+		System.out.println("Enter the value of n: ");
+		int n = scan.nextInt(); //3
+		for (int i = 1; i <=n ; i++) {
+			for (int j = 1; j <=10 ; j++) {
+				System.out.println(i+" x "+j+" = "+ (i*j));
+			}
+			System.out.println();
+		}
+	}
+}
